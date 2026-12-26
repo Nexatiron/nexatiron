@@ -1,16 +1,29 @@
-## Hi there 👋
+# Nexatiron
 
-<!--
-**Nexatiron/nexatiron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Silicon & Hardware Design Studio**  
+RTL Design | Functional Verification | FPGA Prototyping | PCB Design
 
-Here are some ideas to get you started:
+Nexatiron helps startups and hardware teams turn ideas into working silicon and hardware prototypes—from RTL and verification to FPGA bring-up and PCB design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+- **RTL Design** — Verilog/SystemVerilog digital blocks, FSMs, datapath/control logic, IP cores (UART, SPI, I2C, AXI-Lite)
+- **Functional Verification** — SystemVerilog testbenches, self-checking tests, assertions, and debug
+- **FPGA Prototyping** — Simulation, synthesis, implementation, and board-level testing (Vivado/Quartus)
+- **PCB Design** — Schematic capture, PCB layout, BOM, and prototype-ready boards (KiCad/Altium)
+
+## Tools & Technologies
+**Languages:** Verilog, SystemVerilog, C/C++, Python, Tcl  
+**EDA/Tools:** Vivado, Quartus, ModelSim/Questa, Verilator, GTKWave, KiCad, Altium, Git  
+**Areas:** RTL Design, Digital Design, Testbench Development, Assertions, FPGA Implementation, STA/CDC Basics
+
+## Current Work
+- Building open portfolio projects for digital IP design and verification
+- Developing reusable RTL blocks with testbenches and documentation
+
+## Contact
+- **Email:** nexatiron.official@gmail.com
+- **LinkedIn:** [[Nexatiron / Samuel Ukey](<add-your-linkedin-link>)](https://www.linkedin.com/in/nexatiron-undefined-694756458/)
+- **Founder:** Samuel Ukey
+
+---
+*Open to contract, part-time, and project-based remote work.*
