@@ -21,6 +21,7 @@ Nexatiron helps startups, labs, and product teams turn ideas into reliable, prot
 - **[RISC-V RV32I Core + FPGA Demo](https://github.com/Nexatiron/RISC-V-RV32I-Core-FPGA-Demo)** — 32-bit RISC-V CPU core with a small SoC, testbenches, and a Basys3 FPGA demo. A 148-instruction testbench covers all RV32I instruction classes.
 - **[AXI4-Lite GPIO / Timer Peripheral + Testbench](https://github.com/Nexatiron/AXI4-Lite-Peripheral-Testbench)** — Parameterizable AXI4-Lite slave with a self-checking SystemVerilog testbench and protocol checker. 856 checks pass with 0 protocol errors.
 - **[SPI Master/Slave IP + Verification](https://github.com/Nexatiron/SPI-Master-Slave-IP-Verification)** — Configurable full-duplex SPI master and slave (all four modes) with self-checking testbenches. 268 test frames pass on Icarus Verilog and Verilator.
+- **[FPGA Peripheral + Custom PCB + Host Demo](https://github.com/Nexatiron/FPGA-Peripheral-Custom-PCB-Host-Demo)** — iCE40UP5K SPI sensor hub peripheral (GPIO, PWM, 12-bit ADC) with a custom USB-C KiCad carrier board and a Python host app. 14 host tests pass; the PCB is not yet manufactured.
 
 > More repositories and demos will be added as projects ship.
 
