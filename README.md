@@ -14,12 +14,13 @@ Nexatiron helps startups, labs, and product teams turn ideas into reliable, prot
 
 ## Tools & Technologies
 
-`SystemVerilog` `Verilog` `RISC-V` `AXI4-Lite` `Vivado` `Quartus` `ModelSim` `Questa` `Verilator` `KiCad` `Altium`
+`SystemVerilog` `Verilog` `RISC-V` `AXI4-Lite` `SPI` `Vivado` `Quartus` `ModelSim` `Questa` `Icarus Verilog` `Verilator` `Yosys` `KiCad` `Altium`
 
-## Current Projects
+## Projects
 
-- **RISC-V RV32I Core** *(in progress)* — 32-bit RISC-V core designed for FPGA prototyping and verification.
-- **AXI4-Lite Peripheral IP** *(in progress)* — Register-based peripheral with an AXI4-Lite interface and verification testbench.
+- **[RISC-V RV32I Core + FPGA Demo](https://github.com/Nexatiron/RISC-V-RV32I-Core-FPGA-Demo)** — 32-bit RISC-V CPU core with a small SoC, testbenches, and a Basys3 FPGA demo. A 148-instruction testbench covers all RV32I instruction classes.
+- **[AXI4-Lite GPIO / Timer Peripheral + Testbench](https://github.com/Nexatiron/AXI4-Lite-Peripheral-Testbench)** — Parameterizable AXI4-Lite slave with a self-checking SystemVerilog testbench and protocol checker. 856 checks pass with 0 protocol errors.
+- **[SPI Master/Slave IP + Verification](https://github.com/Nexatiron/SPI-Master-Slave-IP-Verification)** — Configurable full-duplex SPI master and slave (all four modes) with self-checking testbenches. 268 test frames pass on Icarus Verilog and Verilator.
 
 > More repositories and demos will be added as projects ship.
 
